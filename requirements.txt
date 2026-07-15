@@ -4,5 +4,5 @@ chromadb
 langchain
 langchain-community
 pypdf
-sentence-transforms
+sentence-transformers
 python-dotenv
